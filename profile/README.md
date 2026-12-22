@@ -1,3 +1,5 @@
+![Contemplative AI Initiative](banner.png)
+
 # Contemplative AI Initiative｜観想的AIイニシアチブ
 
 **思いやりで、人を幸せにするAI**
